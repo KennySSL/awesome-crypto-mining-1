@@ -68,6 +68,8 @@
 - **[CryptoCompare Mining Calculator](https://www.cryptocompare.com/mining/calculator/)** - A comprehensive mining profitability calculator.
 - **[GPU Mining Electricity Break-Even Calculator](https://vexioagency.github.io/pc-hosting-costs/mining-electricity/)** - Uses equal-length whole-PC energy readings, your mining payout and your electricity rate to calculate extra power costs and the break-even price per kWh.
 - **[NiceHash Profitability Calculator](https://www.nicehash.com/profitability-calculator)** - Calculates the potential earnings from mining using NiceHash.
+- **[ASIC Miner Value](https://www.asicminervalue.com/)** - Provides detailed profitability data for various ASIC miners.
+- **[RentHash Hashpower Price Index](https://renthash.io/hashpower-price-index)** - Live median cost to rent hashrate per algorithm (SHA-256, Scrypt, RandomX, KawPow and more), with daily history, an open JSON feed and an [open-source CLI](https://github.com/RentHash/renthash-hashpower-index).
 - **[XMRList Monero Mining Calculator](https://xmrlist.com/tools/mining-calculator)** - A Monero (XMR) profitability calculator using live network difficulty and price, with electricity cost, break-even and P2Pool stats.
 - **[WhatToMine](https://whattomine.com/)** - A popular tool for calculating the profitability of various cryptocurrencies based on current hardware and market conditions.
 
