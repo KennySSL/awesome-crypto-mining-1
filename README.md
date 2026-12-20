@@ -54,6 +54,7 @@
 - **[Antpool](https://www.antpool.com/)** - One of the largest mining pools operated by Bitmain, supporting Bitcoin and other cryptocurrencies.
 - **[2Miners](https://2miners.com/)** - A mining pool supporting a variety of cryptocurrencies with a user-friendly interface.
 - **[Ethermine](https://ethermine.org/)** - The largest Ethereum mining pool, known for its low fees and high payouts.
+- [HashHaven.eu](https://hashhaven.eu/) - European 100% non-custodial multi-coin PoW mining pool (SOLO 99/1 & direct coinbase-split cbPPLNS) for 22+ GPU and CPU coins (RVN, EVR, NEOX, FIRO, VTC, MEWC, XNA, RTM, YERB, ZMR, etc.) with 1% fee, TLS Stratum, public JSON API, and HashHaven OS.
 
 ## Cloud Mining
 
